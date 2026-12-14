@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/partylang/party"><img src="https://img.shields.io/badge/PArty-the%20compiler-e76624?style=for-the-badge&logo=github&logoColor=white" alt="PArty, the compiler"></a>
-  <a href="https://github.com/partylang/party/blob/main/docs/performance.md"><img src="https://img.shields.io/badge/speed-8.0%C3%97%20CPython-111111?style=for-the-badge" alt="8.0 times the speed of CPython"></a>
+  <a href="https://github.com/partylang/party/blob/main/docs/performance.md"><img src="https://img.shields.io/badge/speed-8.3%C3%97%20CPython-111111?style=for-the-badge" alt="8.3 times the speed of CPython"></a>
   <a href="https://github.com/partylang/party/blob/main/docs/README.md"><img src="https://img.shields.io/badge/docs-read-0ea5e9?style=for-the-badge" alt="Documentation"></a>
   <a href="https://github.com/partylang/party/blob/main/docs/conversion.md"><img src="https://img.shields.io/badge/status-tracked%20in%20the%20open-2ea44f?style=for-the-badge" alt="Conversion status"></a>
 </p>
@@ -31,11 +31,11 @@ the compiled program printed exactly what CPython printed.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partylang/party/main/docs/assets/speed-dark.svg">
-  <img src="https://raw.githubusercontent.com/partylang/party/main/docs/assets/speed-light.svg" alt="Bar chart of 13 benchmarks: PArty binaries run 1.9 to 27.6 times faster than CPython" width="100%">
+  <img src="https://raw.githubusercontent.com/partylang/party/main/docs/assets/speed-light.svg" alt="Bar chart of 13 benchmarks: PArty binaries run 2.1 to 28.8 times faster than CPython" width="100%">
 </picture>
 
-- **27.6×** on a tight integer loop, **17.0×** on recursion, **11.7×** on float arithmetic.
-- **8.0×** geometric mean over 13 benchmarks, against CPython 3.15.2.
+- **28.8×** on a tight integer loop, **17.3×** on recursion, **12.0×** on float arithmetic.
+- **8.3×** geometric mean over 13 benchmarks, against CPython 3.15.2.
 - **1.5 MB** of memory where CPython needs about 14 MB.
 - **309 ms to 21 ms** for an endpoint of a FastAPI service, with its analytics compiled.
 - **1.9×** on sorting. We print the weak ones too.
