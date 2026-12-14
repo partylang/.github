@@ -1,0 +1,61 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/partylang/party/main/docs/assets/org-banner.svg" alt="PArty: we compile Python straight to ARM64 assembly" width="100%">
+</div>
+
+<p align="center">
+  <a href="https://github.com/partylang/party"><img src="https://img.shields.io/badge/PArty-the%20compiler-e76624?style=for-the-badge&logo=github&logoColor=white" alt="PArty, the compiler"></a>
+  <a href="https://github.com/partylang/party/blob/main/docs/performance.md"><img src="https://img.shields.io/badge/speed-8.0%C3%97%20CPython-111111?style=for-the-badge" alt="8.0 times the speed of CPython"></a>
+  <a href="https://github.com/partylang/party/blob/main/docs/README.md"><img src="https://img.shields.io/badge/docs-read-0ea5e9?style=for-the-badge" alt="Documentation"></a>
+  <a href="https://github.com/partylang/party/blob/main/docs/conversion.md"><img src="https://img.shields.io/badge/status-tracked%20in%20the%20open-2ea44f?style=for-the-badge" alt="Conversion status"></a>
+</p>
+
+---
+
+## Who we are
+
+We are building **PArty**, a compiler that turns Python into native ARM64
+binaries. No interpreter in the output, no bytecode, no annotations required.
+The runtime library is written in Python and compiled by PArty itself.
+
+Most "fast Python" comes with an asterisk. Ours comes with a script: every
+number we publish is printed by a file in the repository, next to a check that
+the compiled program printed exactly what CPython printed.
+
+## Repositories
+
+| Repository | Stars | What it does |
+|---|---:|---|
+| [**party**](https://github.com/partylang/party) | [![stars](https://img.shields.io/github/stars/partylang/party?style=flat-square&color=facc15)](https://github.com/partylang/party/stargazers) | The compiler. `party app.py` gives you a binary; `party --hybrid` builds any Python program, Django and FastAPI included; `party.accel` runs compiled functions inside ordinary Python. |
+
+## The numbers
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partylang/party/main/docs/assets/speed-dark.svg">
+  <img src="https://raw.githubusercontent.com/partylang/party/main/docs/assets/speed-light.svg" alt="Bar chart of 13 benchmarks: PArty binaries run 1.9 to 27.6 times faster than CPython" width="100%">
+</picture>
+
+- **27.6×** on a tight integer loop, **17.0×** on recursion, **11.7×** on float arithmetic.
+- **8.0×** geometric mean over 13 benchmarks, against CPython 3.15.2.
+- **1.5 MB** of memory where CPython needs about 14 MB.
+- **309 ms to 21 ms** for an endpoint of a FastAPI service, with its analytics compiled.
+- **1.9×** on sorting. We print the weak ones too.
+
+## The pipeline
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partylang/party/main/docs/assets/pipeline-dark.svg">
+  <img src="https://raw.githubusercontent.com/partylang/party/main/docs/assets/pipeline-light.svg" alt="app.py is parsed, lowered to a typed IR, given registers, emitted as ARM64 assembly and linked into a binary" width="100%">
+</picture>
+
+## How we work
+
+- **Measured, not claimed.** `bench/run.py` runs every benchmark under CPython and as a PArty binary and compares the output.
+- **Checked against CPython.** Every test program must print what CPython prints, exit the way CPython exits, and free its memory.
+- **No silent differences.** What PArty cannot compile is a compile error with a line number, never a program that quietly does something else. The known differences are [written down](https://github.com/partylang/party/blob/main/docs/differences.md).
+- **Progress in the open.** [Conversion status](https://github.com/partylang/party/blob/main/docs/conversion.md) counts how much of Python is converted and what comes next.
+
+---
+
+<p align="center">
+  <sub>If a number is on this page, a script in the repository printed it.</sub>
+</p>
