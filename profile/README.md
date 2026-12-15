@@ -24,6 +24,9 @@ Most "fast Python" comes with an asterisk. Ours comes with a script: every
 number we publish is printed by a file in the repository, next to a check that
 the compiled program printed exactly what CPython printed.
 
+Party is a [Camouflage Networks](https://camouflagenetworks.com/party) project,
+open source under the MIT licence.
+
 ## Repositories
 
 | Repository | Stars | What it does |
@@ -41,7 +44,7 @@ the compiled program printed exactly what CPython printed.
 - **8.3×** geometric mean over 13 benchmarks, against CPython 3.15.2.
 - **1.5 MB** of memory where CPython needs about 14 MB.
 - **309 ms to 21 ms** for an endpoint of a FastAPI service, with its analytics compiled.
-- **1.9×** on sorting. We print the weak ones too.
+- **2.1×** on sorting. We print the weak ones too.
 
 ## The pipeline
 
@@ -65,4 +68,8 @@ the compiled program printed exactly what CPython printed.
 
 <p align="center">
   <sub>If a number is on this page, a script in the repository printed it.</sub>
+</p>
+
+<p align="center">
+  <sub>© 2026 <a href="https://camouflagenetworks.com">Camouflage Networks, Inc.</a> · Party is released under the <a href="https://github.com/partylang/party/blob/main/LICENSE">MIT licence</a></sub>
 </p>
