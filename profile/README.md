@@ -1,9 +1,12 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/partylang/party/main/docs/assets/org-banner.svg" alt="Party: we compile Python straight to ARM64 assembly" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/partylang/party/main/docs/assets/org-banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/partylang/party/main/docs/assets/org-banner-light.svg" alt="Party: we compile Python straight to ARM64 assembly" width="100%">
+  </picture>
 </div>
 
 <p align="center">
-  <a href="https://github.com/partylang/party"><img src="https://img.shields.io/badge/Party-the%20compiler-e76624?style=for-the-badge&logo=github&logoColor=white" alt="Party, the compiler"></a>
+  <a href="https://github.com/partylang/party"><img src="https://img.shields.io/badge/Party-the%20compiler-7000a3?style=for-the-badge&logo=github&logoColor=white" alt="Party, the compiler"></a>
   <a href="https://github.com/partylang/party/blob/main/docs/performance.md"><img src="https://img.shields.io/badge/speed-8.3%C3%97%20CPython-111111?style=for-the-badge" alt="8.3 times the speed of CPython"></a>
   <a href="https://github.com/partylang/party/blob/main/docs/README.md"><img src="https://img.shields.io/badge/docs-read-0ea5e9?style=for-the-badge" alt="Documentation"></a>
   <a href="https://github.com/partylang/party/blob/main/docs/conversion.md"><img src="https://img.shields.io/badge/status-tracked%20in%20the%20open-2ea44f?style=for-the-badge" alt="Conversion status"></a>
@@ -55,6 +58,10 @@ the compiled program printed exactly what CPython printed.
 - **Progress in the open.** [Conversion status](https://github.com/partylang/party/blob/main/docs/conversion.md) counts how much of Python is converted and what comes next.
 
 ---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/partylang/.github/main/profile/icon.svg" alt="The Party icon: a party popper" width="64">
+</p>
 
 <p align="center">
   <sub>If a number is on this page, a script in the repository printed it.</sub>
