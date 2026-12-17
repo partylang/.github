@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://github.com/partylang/party"><img src="https://img.shields.io/badge/Party-the%20compiler-7000a3?style=for-the-badge&logo=github&logoColor=white" alt="Party, the compiler"></a>
   <a href="https://github.com/partylang/mode"><img src="https://img.shields.io/badge/Mode-the%20editor-e81ca2?style=for-the-badge&logo=github&logoColor=white" alt="Mode, the editor"></a>
+  <a href="https://discord.gg/vk8fCCYk2M"><img src="https://img.shields.io/badge/Discord-join%20the%20party-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord server"></a>
   <a href="https://github.com/partylang/party/blob/main/docs/performance.md"><img src="https://img.shields.io/badge/speed-9.4%C3%97%20CPython-111111?style=for-the-badge" alt="9.4 times the speed of CPython"></a>
   <a href="https://github.com/partylang/party/blob/main/docs/README.md"><img src="https://img.shields.io/badge/docs-read-0ea5e9?style=for-the-badge" alt="Documentation"></a>
   <a href="https://github.com/partylang/party/blob/main/docs/conversion.md"><img src="https://img.shields.io/badge/status-tracked%20in%20the%20open-2ea44f?style=for-the-badge" alt="Conversion status"></a>
